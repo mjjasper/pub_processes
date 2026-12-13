@@ -1,10 +1,4 @@
 site_name: UnWrecked Press Publishing Process
-nav:
-  - Home: index.md
-  - Manuscripts:
-      - eBooks: ebooks.md
-      - Trade Paperbacks: tpbs.md
-  - Covers: covers.md
 theme:
   name: material
   features:
@@ -12,3 +6,9 @@ theme:
     - navigation.expand       # expands all groups by default
     - navigation.indexes      # lets a group's index.md act as the group's landing page
     - navigation.path         # breadcrumbs above the page title
+nav:
+  - Home: index.md
+  - Manuscripts:
+      - eBooks: ebooks.md
+      - Trade Paperbacks: tpbs.md
+  - Covers: covers.md
