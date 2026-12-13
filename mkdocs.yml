@@ -6,6 +6,7 @@ nav:
       - Trade Paperbacks: tpbs.md
   - Covers: covers.md
 theme:
+  name: material
   features:
     - navigation.sections     # renders top-level groups as expanded section headers
     - navigation.expand       # expands all groups by default
