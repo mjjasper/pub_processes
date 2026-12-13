@@ -1,6 +1,6 @@
 # UnWrecked Press: The Publishing Process
 
-For the current site, see  [Unwrecked Press](https://michaeljasper.net/unwrecked-press/).
+For the current UnWrecked Press web page, see  [Unwrecked Press](https://michaeljasper.net/unwrecked-press/).
 
 ## What UnWrecked Press creates
 
