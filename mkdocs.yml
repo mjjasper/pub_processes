@@ -1,4 +1,7 @@
 site_name: UnWrecked Press Publishing Process
 nav:
   - Home: index.md
-  
+  - Manuscripts:
+      - eBooks: ebooks.md
+      - Trade Paperbacks: tpbs.md
+  - Covers: covers.md
