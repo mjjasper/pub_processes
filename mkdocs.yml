@@ -5,3 +5,9 @@ nav:
       - eBooks: ebooks.md
       - Trade Paperbacks: tpbs.md
   - Covers: covers.md
+theme:
+  features:
+    - navigation.sections     # renders top-level groups as expanded section headers
+    - navigation.expand       # expands all groups by default
+    - navigation.indexes      # lets a group's index.md act as the group's landing page
+    - navigation.path         # breadcrumbs above the page title
