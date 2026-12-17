@@ -12,7 +12,7 @@ For novels, story collections, novellas, short stories, and more...
 ## Project processes (add links)
 * [Formatting an ebook](ebooks.md)
 * [Formatting a trade paperback](tpbs.md)
-* Formating a hardcover (tbd)
+* Formatting a hardcover (coming soon)
 * [Setting up an audiobook](audiobooks.md)
 * [Creating a cover](covers.md)
 * Managing a new release
@@ -21,3 +21,4 @@ For novels, story collections, novellas, short stories, and more...
     * [Amazon KDP](amazon_kdp.md)
     * [Draft2Digital](draft2digital.md)
     * [GooglePlay](googleplay.md)
+    * [My Store](https://payhip.com/MichaelJasper)
