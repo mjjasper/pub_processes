@@ -13,4 +13,4 @@ nav:
       - Trade Paperbacks: tpbs.md
   - Covers: covers.md
 env:
-  NO_MKDOCS_2_WARNING: "1"
+  NO_MKDOCS_2_WARNING=1
