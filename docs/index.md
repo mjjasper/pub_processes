@@ -21,4 +21,4 @@ For novels, story collections, novellas, short stories, and more...
     * [Amazon KDP](amazon_kdp.md)
     * [Draft2Digital](draft2digital.md)
     * [GooglePlay](googleplay.md)
-    * [My Store](https://payhip.com/MichaelJasper)
+    * [My Store](mystore.md)

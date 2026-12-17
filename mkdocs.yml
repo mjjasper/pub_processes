@@ -11,6 +11,7 @@ nav:
   - Manuscripts:
       - eBooks: ebooks.md
       - Trade Paperbacks: tpbs.md
+      - Audiobooks: audiobooks.md
   - Covers: covers.md
   - Distributors:
       - Amazon KDP: amazon_kdp.md
