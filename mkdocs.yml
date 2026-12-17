@@ -12,8 +12,8 @@ nav:
       - eBooks: ebooks.md
       - Trade Paperbacks: tpbs.md
   - Covers: covers.md
-  - Distributors: distributors.md
-    -Amazon KDP: amazon_kdp.md
-    -Draft2Digital: draft2digital.md
-    -GooglePlay Books: googleplay.md
-    -My Store: mystore.md
+  - Distributors:
+      - Amazon KDP: amazon_kdp.md
+      - Draft2Digital: draft2digital.md
+      - GooglePlay Books: googleplay.md
+      - My Store: mystore.md
