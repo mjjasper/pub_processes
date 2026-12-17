@@ -12,3 +12,4 @@ nav:
       - eBooks: ebooks.md
       - Trade Paperbacks: tpbs.md
   - Covers: covers.md
+NO_MKDOCS_2_WARNING=1
